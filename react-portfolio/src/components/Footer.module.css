@@ -1,0 +1,17 @@
+.footer {
+  padding: 1.5rem;
+  background: linear-gradient(105deg, #211130, #3B1552 60%, #1D3B35);
+  color: #CBD5E1;
+  text-align: center;
+}
+
+.footer p {
+  margin: 0;
+  font-size: 0.9rem;
+}
+
+@media (max-width: 600px) {
+  .footer {
+    padding: 1.25rem 1rem;
+  }
+}
